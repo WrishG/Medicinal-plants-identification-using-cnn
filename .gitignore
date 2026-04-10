@@ -1,0 +1,5 @@
+# Ignore the datasets folder
+V1_dataset/
+venv/
+__pycache__/
+*.pyc
